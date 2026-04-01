@@ -6,10 +6,10 @@ services:
     container_name: neiu-mysql
     restart: unless-stopped
     environment:
-      MYSQL_ROOT_PASSWORD: 693753_CS315_ggh
-      MYSQL_DATABASE: ggheata
-      MYSQL_USER: ggheata
-      MYSQL_PASSWORD: 693753_CS315_ggh
+      MYSQL_ROOT_PASSWORD:
+      MYSQL_DATABASE: 
+      MYSQL_USER:
+      MYSQL_PASSWORD: 
     ports:
       - "3306:3306"
     volumes:
